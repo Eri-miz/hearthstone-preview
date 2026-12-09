@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#451f25">
+  <meta name="description" content="A visual preview of Hearthstone Property Manager, a resident-centered property management concept.">
+  <title>Hearthstone | Property care, made clear</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Hearthstone home"><span class="brand-mark">H</span><span>HEARTHSTONE<small>PROPERTY MANAGEMENT</small></span></a>
+    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#how-it-works">How it works</a></nav>
+    <a class="header-link" href="#experience">Explore the preview <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> RESIDENCES, THOUGHTFULLY MANAGED</p>
+        <h1>Property care,<br><em>made clear.</em></h1>
+        <p class="hero-intro">A calmer way for property managers and residents to stay on top of the details that make a place feel like home.</p>
+        <div class="hero-actions"><a class="button primary" href="#experience">Explore the experience <span aria-hidden="true">→</span></a><a class="text-link" href="#how-it-works">See how it works</a></div>
+        <div class="hero-note"><span class="stars" aria-hidden="true">✦ ✦ ✦ ✦ ✦</span><span>One shared system · Two thoughtful experiences</span></div>
+      </div>
+      <div class="hero-art" aria-label="A calm visual preview of a Hearthstone property dashboard">
+        <div class="sun"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="building"><div class="roof"></div><div class="building-body"><div class="window-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="door"></div></div></div>
+        <div class="tree tree-left"><i></i><i></i><i></i><b></b></div><div class="tree tree-right"><i></i><i></i><i></i><b></b></div>
+        <div class="art-caption"><span>HEARTHSTONE RESIDENCES</span><span>✦ &nbsp; A PLACE TO CALL HOME</span></div>
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-label="Preview details"><div><span class="strip-number">01</span><span>Manager workspace</span></div><div><span class="strip-number">02</span><span>Resident portal</span></div><div><span class="strip-number">03</span><span>Clear request updates</span></div></section>
+
+    <section class="experience section" id="experience">
+      <div class="section-heading"><div><p class="eyebrow">A SHARED EXPERIENCE</p><h2>Two perspectives.<br><em>One well-run home.</em></h2></div><p>Choose a view to see how Hearthstone helps each person stay informed. This preview uses sample information only.</p></div>
+      <div class="view-switch" role="group" aria-label="Choose a preview view"><button class="view-tab active" type="button" data-view="manager" aria-pressed="true"><span class="tab-icon">▦</span> Manager view</button><button class="view-tab" type="button" data-view="resident" aria-pressed="false"><span class="tab-icon">⌂</span> Resident view</button><span class="sample-label">SAMPLE PREVIEW</span></div>
+
+      <section class="preview-window" id="manager-view" data-panel="manager" aria-label="Sample manager dashboard">
+        <div class="preview-topbar"><span class="mini-brand"><span class="mini-mark">H</span> Hearthstone <small>PROPERTY MANAGER</small></span><span class="preview-date">MONDAY, DECEMBER 10 <b>AL</b></span></div>
+        <div class="preview-content"><div class="preview-title"><div><span class="crumb">PROPERTY MANAGEMENT &nbsp; / &nbsp; OVERVIEW</span><h3>Good morning, Alex</h3><p>Here’s a clear view of what needs your attention.</p></div><span class="status-chip"><i></i> All systems in order</span></div>
+          <div class="metric-grid"><article class="metric"><span>RESIDENTS</span><strong>12</strong><small>Across your property</small><b class="metric-mark">♙</b></article><article class="metric"><span>PAYMENTS TO REVIEW</span><strong>02</strong><small>Waiting for confirmation</small><b class="metric-mark">₱</b></article><article class="metric"><span>OPEN REQUESTS</span><strong>03</strong><small>1 marked high priority</small><b class="metric-mark">◇</b></article></div>
+          <div class="manager-lower"><article class="preview-panel"><div class="panel-heading"><span><b>Recent maintenance</b><small>Requests that need a follow-up</small></span><span class="panel-count">03</span></div><div class="request-row"><span class="request-icon">◇</span><span class="request-main"><b>Kitchen faucet is leaking</b><small>Jordan Lee · Unit A-204</small></span><span class="pill progress">In progress</span></div><div class="request-row"><span class="request-icon">◇</span><span class="request-main"><b>Air conditioning is noisy</b><small>Casey Morgan · Unit C-302</small></span><span class="pill open">Open</span></div></article><article class="attention-card"><span class="attention-icon">✦</span><p class="eyebrow">A HELPFUL REMINDER</p><h4>Two leases are coming up for renewal.</h4><p>Review upcoming dates and contact residents early.</p><span class="attention-foot">LEASES &nbsp; · &nbsp; THIS MONTH</span></article></div>
+        </div>
+      </section>
+
+      <section class="preview-window" id="resident-view" data-panel="resident" aria-label="Sample resident portal" hidden>
+        <div class="preview-topbar"><span class="mini-brand"><span class="mini-mark">H</span> Hearthstone <small>RESIDENT PORTAL</small></span><span class="preview-date">YOUR HOME <b>JL</b></span></div>
+        <div class="preview-content"><div class="preview-title"><div><span class="crumb">RESIDENT PORTAL &nbsp; / &nbsp; MY HOME</span><h3>Welcome home, Jordan</h3><p>Your lease, payments, and requests in one place.</p></div><span class="unit-chip">UNIT A-204</span></div>
+          <div class="resident-layout"><article class="resident-home"><div class="home-art"><span class="home-sun"></span><div class="home-building"><i></i><i></i><i></i><i></i><b></b></div><span class="home-tree">✦</span></div><div class="home-details"><span><small>YOUR ADDRESS</small><b>Hearthstone Residences</b><em>Unit A-204</em></span><span class="home-badge">CURRENT RESIDENT</span></div></article><div class="resident-side"><article class="resident-info"><span><small>LEASE ENDS</small><b>September 30</b></span><span><small>MONTHLY RENT</small><b>₱18,500</b></span></article><article class="resident-action"><span class="action-icon">₱</span><span><b>Payment options</b><small>See the methods available to you</small></span><span class="action-arrow">→</span></article><article class="resident-action"><span class="action-icon">◇</span><span><b>Maintenance request</b><small>Kitchen faucet · In progress</small></span><span class="action-arrow">→</span></article></div></div>
+        </div>
+      </section>
+
+      <p class="preview-disclaimer"><span aria-hidden="true">ⓘ</span> Visual demo only. Names and figures are examples. Sign-in, payments, and record saving are disabled on this preview.</p>
+    </section>
+
+    <section class="how section" id="how-it-works"><div class="section-heading compact"><div><p class="eyebrow">THE EVERYDAY FLOW</p><h2>From a question<br><em>to a clear update.</em></h2></div><p>Residents can share an issue, and managers can keep its progress visible from one place.</p></div><div class="flow"><article><span class="flow-index">01</span><span class="flow-symbol">⌂</span><h3>A resident notices</h3><p>A home issue comes up, like a leaking faucet.</p></article><span class="flow-line" aria-hidden="true"></span><article><span class="flow-index">02</span><span class="flow-symbol">◇</span><h3>A request is recorded</h3><p>The resident shares the issue in their portal.</p></article><span class="flow-line" aria-hidden="true"></span><article><span class="flow-index">03</span><span class="flow-symbol">✓</span><h3>Progress stays clear</h3><p>The manager updates the status for the resident.</p></article></div></section>
+
+    <section class="closing"><p class="eyebrow">HEARTHSTONE PROPERTY MANAGEMENT</p><h2>Thoughtful care,<br><em>from the first hello.</em></h2><p>A visual preview made for exploring the manager and resident experience.</p><a class="button light" href="#experience">Explore both views <span aria-hidden="true">↑</span></a></section>
+  </main>
+  <footer class="site-footer"><span>© HEARTHSTONE · VISUAL DEMO</span><span>Sample content only · No real resident records</span></footer>
+  <p class="sr-only" id="view-announcement" aria-live="polite"></p>
+</body>
+</html>
